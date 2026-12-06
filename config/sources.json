@@ -2,39 +2,34 @@
 {
   "metadata": {
     "project": "Dugout UK Master Tracker",
-    "description": "UK cinema websites and data sources"
+    "description": "Verified candidate sources for UK venue discovery"
   },
   "sources": [
     {
       "source_id": "UKCD001",
       "name": "UK Cinemas Directory",
       "url": "https://ukcinemas.org/",
-      "source_type": "cinema_directory",
-      "purpose": "Discover operating cinemas and auditorium information",
+      "source_type": "operating_cinema_directory",
+      "purpose": "Discover operating cinemas, addresses and auditorium counts",
+      "limitations": "Unofficial directory; venue information may be outdated",
       "status": "candidate"
     },
     {
       "source_id": "CINEMAE001",
       "name": "Cinemae UK",
       "url": "https://cinemae.net/gb/venues/",
-      "source_type": "cinema_directory",
-      "purpose": "Discover commercial, independent and community cinemas",
+      "source_type": "cinema_venue_directory",
+      "purpose": "Discover commercial, independent, arthouse and community venues",
+      "limitations": "Coverage and screen data may be incomplete",
       "status": "candidate"
     },
     {
       "source_id": "UKCA001",
       "name": "UK Cinema Association",
       "url": "https://www.cinemauk.org.uk/about-us/members-list/",
-      "source_type": "industry_directory",
-      "purpose": "Discover cinema operators and independent screening venues",
-      "status": "candidate"
-    },
-    {
-      "source_id": "UKVG001",
-      "name": "UK Venue Guide",
-      "url": "https://ukvenueguide.co.uk/type/cinemas/",
-      "source_type": "venue_directory",
-      "purpose": "Cross-check UK cinema venue records",
+      "source_type": "industry_members_directory",
+      "purpose": "Discover member cinemas, operators and independent venues",
+      "limitations": "Membership is not a complete list of every UK screening venue",
       "status": "candidate"
     }
   ]
