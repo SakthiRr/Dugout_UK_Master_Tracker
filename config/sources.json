@@ -8,7 +8,7 @@
     {
       "source_id": "UKCD001",
       "name": "UK Cinemas Directory",
-      "url": "https://ukcinemas.org/",
+      "url": "https://ukcinemas.org/open/",
       "source_type": "operating_cinema_directory",
       "purpose": "Discover operating cinemas, addresses and auditorium counts",
       "limitations": "Unofficial directory; venue information may be outdated",
