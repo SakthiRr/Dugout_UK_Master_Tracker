@@ -4,5 +4,38 @@
     "project": "Dugout UK Master Tracker",
     "description": "UK cinema websites and data sources"
   },
-  "sources": []
+  "sources": [
+    {
+      "source_id": "UKCD001",
+      "name": "UK Cinemas Directory",
+      "url": "https://ukcinemas.org/",
+      "source_type": "cinema_directory",
+      "purpose": "Discover operating cinemas and auditorium information",
+      "status": "candidate"
+    },
+    {
+      "source_id": "CINEMAE001",
+      "name": "Cinemae UK",
+      "url": "https://cinemae.net/gb/venues/",
+      "source_type": "cinema_directory",
+      "purpose": "Discover commercial, independent and community cinemas",
+      "status": "candidate"
+    },
+    {
+      "source_id": "UKCA001",
+      "name": "UK Cinema Association",
+      "url": "https://www.cinemauk.org.uk/about-us/members-list/",
+      "source_type": "industry_directory",
+      "purpose": "Discover cinema operators and independent screening venues",
+      "status": "candidate"
+    },
+    {
+      "source_id": "UKVG001",
+      "name": "UK Venue Guide",
+      "url": "https://ukvenueguide.co.uk/type/cinemas/",
+      "source_type": "venue_directory",
+      "purpose": "Cross-check UK cinema venue records",
+      "status": "candidate"
+    }
+  ]
 }
