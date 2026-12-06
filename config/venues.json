@@ -4,7 +4,27 @@
     "project": "Dugout UK Master Tracker",
     "version": "1.0",
     "country": "United Kingdom",
-    "last_updated": null
+    "last_updated": null,
+    "total_venues": 0
+  },
+  "venue_schema": {
+    "venue_id": "Permanent unique venue identifier",
+    "venue_name": "Official cinema or venue name",
+    "operator": "Cinema chain or independent operator",
+    "venue_type": "Multiplex, independent, arthouse, theatre, arts_centre or community",
+    "status": "Active, temporarily_closed, permanently_closed or unverified",
+    "address": "Full street address",
+    "city": "City or town",
+    "postcode": "UK postcode",
+    "country": "England, Scotland, Wales or Northern Ireland",
+    "latitude": null,
+    "longitude": null,
+    "screen_count": null,
+    "screens": [],
+    "website": null,
+    "booking_url": null,
+    "source_ids": [],
+    "last_verified": null
   },
   "venues": []
 }
